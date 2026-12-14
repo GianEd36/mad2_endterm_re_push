@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813375542900",
+    "project_id": "etrmad2-48614",
+    "storage_bucket": "etrmad2-48614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813375542900:android:5aeda154f8d9e7ada6a321",
+        "android_client_info": {
+          "package_name": "com.example.maps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXgR50QmqOc65jNjH0fAHw7t96PpEfPNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

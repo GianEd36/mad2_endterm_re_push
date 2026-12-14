@@ -1,0 +1,1 @@
+ C:\\Users\\Paduro\ Pa\ Duro\\Flutter\\etr_mad2\\.dart_tool\\flutter_build\\7f63051c426cef264d033cf4a1fc5757\\native_assets.json: 
