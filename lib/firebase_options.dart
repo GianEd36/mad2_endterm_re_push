@@ -53,11 +53,11 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDXgR50QmqOc65jNjH0fAHw7t96PpEfPNI',
-    appId: '1:813375542900:android:5aeda154f8d9e7ada6a321',
-    messagingSenderId: '813375542900',
-    projectId: 'etrmad2-48614',
-    storageBucket: 'etrmad2-48614.firebasestorage.app',
+    apiKey: 'insertyourownapikeyhere',
+    appId: 'insertyourownappidhere',
+    messagingSenderId: 'insertyourownmesgsenderidhere',
+    projectId: 'insertyourownprojectidhere',
+    storageBucket: 'insertyourownstoragebuckerhere',
   );
 
 }
